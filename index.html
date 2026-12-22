@@ -5,18 +5,17 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>ProDeveloper</title>
   <meta name="description" content="Front-end developer — HTML, CSS, JavaScript. Portfolio of projects." />
-  <link rel="icon" href="assets/T.png" />
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/icon.svg" />
+  <link rel="stylesheet" href="landing.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Sora:wght@600;700&display=swap">
 </head>
 <body>
-
-
-
+  <canvas id="nodes" aria-hidden="true"></canvas>
   <header class="site-header">
     <div class="container">
-      <img class="logo" src="assets/favicon.png" alt="ProDeveloper Logo"> 
-      <nav class="nav">
+      <a href="#top"><img class="logo" src="assets/logo-light.svg" alt="ProDeveloper"></a>
+      <nav class="nav" aria-label="Main">
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -24,115 +23,92 @@
     </div>
   </header>
 
-
-
-
-
-  <main>
+  <main id="top">
     <section class="hero">
       <div class="container">
-        <h1>Hi — I build clean, fast websites.</h1>
-        <p>HTML · CSS · JavaScript — Freelance-ready projects for small businesses.</p>
-        <a class="btn" href="#projects">See my work</a>
+        <div><h1>Websites that bring your <span id="word">business</span> more customers</h1>
+        <p>I design and build fast, mobile-friendly landing pages and websites for small businesses.</p>
+        <a class="btn" href="#contact">Start your project</a>
+        <a class="btn ghost" href="#projects">See my work</a>
+      </div>
+        <div class="shots" aria-hidden="true">
+          <figure class="frame back"><img src="assets/hamdans.png" alt=""></figure>
+          <figure class="frame front"><img src="assets/project1.png" alt=""></figure>
+        </div>
       </div>
     </section>
 
+    <section class="container">
+      <h2>What I can build for you</h2>
+      <div class="services">
+        <div><i>◎</i><h3>Landing pages</h3><p>One focused page that explains your offer and gets people to contact you.</p></div>
+        <div><i>▦</i><h3>Business websites</h3><p>Home, services and contact pages that look right on every screen.</p></div>
+        <div><i>☰</i><h3>Online menus</h3><p>Interactive menus your customers can browse on their phones.</p></div>
+      </div>
+    </section>
 
-
-
-
-    <section id="projects" class="projects container">
-      <h2>Selected Projects</h2>
+    <section id="projects" class="container">
+      <h2>Selected projects</h2>
       <div class="grid">
-        <!-- Project card example -->
-        <article class="card">
-          <a href="https://capitalfitnesssaida.netlify.app" >
-            <img src="assets/project1.png" alt="Project 1 screenshot">
-          <div class="card-body">
-            <h3>Business Landing Page</h3>
-            <p>Responsive landing page for a local Gym — HTML/CSS, responsive, Contact us Buttons</p>
-            </a>
-          </div>
-        </article>
-
-
-
-        <article class="card">
-          <a href="https://malek-mo3ajanat.vercel.app/"> 
-          <img src="assets/project2.png" alt="Project 2 screenshot">
-          <div class="card-body">
-            <h3>Interactive App</h3>
-            <p>JS-heavy app: Restaurant Online Menu-Interactive.</p>
-            </a>
-          </div>
-        </article>
-
-
-        <article class="card">
-          <a href="https://landingpageprodeveloper.netlify.app/">
-          <img src="assets/project3.png" alt="Project 3 screenshot">
-          <div class="card-body">
-            <h3>Business Template Kit</h3>
-            <p>Landing + services + contact templates for fast delivery to clients.</p>
-            </a>
-          </div>
-        </article>
-         
+        <a class="card" href="https://capitalfitnesssaida.netlify.app" target="_blank" rel="noopener">
+          <img src="assets/project1.png" alt="Capital Fitness website" loading="lazy">
+          <div class="card-body"><h3>Capital Fitness</h3><p>A responsive landing page for a local gym, with clear contact buttons.</p><span>View live site</span></div>
+        </a>
+        <div class="card">
+          <img src="assets/hamdans.png" alt="Hamdans Home Maintenance home page" loading="lazy">
+          <div class="card-body"><h3>Hamdans Home Maintenance</h3><p>A website for a home repair company serving Cincinnati and Dayton, Ohio, with services and free estimate requests.</p><span>In progress</span></div>
+        </div>
+        <a class="card" href="projects/cafe/index.html" target="_blank">
+          <img src="assets/cafe.png" alt="Cedar Cup café demo website" loading="lazy">
+          <div class="card-body"><h3>Café landing page</h3><p>A bright demo design for a coffee shop, with a clear menu and a simple layout.</p><span>Demo design</span></div>
+        </a>
       </div>
     </section>
 
     <section id="about" class="container about">
-      <h2>About Me</h2>
-      <p>I’m an intermediate front-end developer focused on clean UI and performance. I build fast landing pages, small business sites, and interactive widgets.</p>
-      <ul class="skills">
-        <li>HTML & CSS (Flexbox, Grid)</li>
-        <li>JavaScript (DOM, Fetch, localStorage)</li>
-        <li>Responsive & Accessible UI</li>
-      </ul>
+      <h2>About me</h2>
+      <div>
+        <p>I’m Mohamad Hamdan, a front-end developer focused on clean design and speed. I build landing pages, small business sites and interactive features.</p>
+        <ul class="skills">
+          <li>HTML and CSS (Flexbox, Grid)</li>
+          <li>JavaScript</li>
+          <li>Responsive, accessible design</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="contact" class="container contact">
-      <h2>Email Us</h2>
-      <form id="contactForm">
-        <label for="name">Name</label>
-        <input id="name" name="name" required>
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" required>
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4" required></textarea>
-        <button type="submit" class="btn">Send message</button>
-        <p id="formStatus" aria-live="polite"></p>
-      </form>
+    <section class="container">
+      <h2>How we work</h2>
+      <ol class="steps">
+        <li><h3>Talk</h3><p>You tell me about your business and what the site should do.</p></li>
+        <li><h3>Design and build</h3><p>I build it and you give feedback as it takes shape.</p></li>
+        <li><h3>Launch</h3><p>Your site goes online, ready to share with customers.</p></li>
+      </ol>
     </section>
 
-    <!-- CONTACT -->
-<section id="contact" class="section  reveal dark">
-  <h2>Contacts Us</h2>
-  <div class="contact-buttons">
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/96181959464" class="social-btn whatsapp" target="_blank" aria-label="Chat with us on WhatsApp">
-        <i class="fab fa-whatsapp"></i> WhatsApp
-    </a>
-
-    <!-- Instagram Button -->
-    <a href="https://www.instagram.com/prodeveloper.web?igsh=MWRwbGhmNDBmYzE0OQ%3D%3D&utm_source=qr" class="social-btn instagram" target="_blank" aria-label="Follow us on Instagram">
-        <i class="fab fa-instagram"></i> Instagram
-    </a>
-
-    <!-- Email Button -->
-    <a href="mailto:prodeveloper.webdeveloper@gmail.com" class="social-btn email" aria-label="Send us an email">
-        <i class="fas fa-envelope"></i> Email
-    </a>
-
-   
-</div>
-</section>
+    <section id="contact" class="contact">
+      <div class="container">
+        <div>
+          <h2>Tell me about your project</h2>
+          <p>Send a short description and I’ll get back to you.</p>
+          <div class="socials">
+            <a href="https://wa.me/96181959464" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            <a href="https://www.instagram.com/prodeveloper.web" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="mailto:prodeveloper.webdeveloper@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+          </div>
+        </div>
+        <form id="contactForm">
+          <label for="name">Name</label><input id="name" name="name" required>
+          <label for="email">Email</label><input id="email" name="email" type="email" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea>
+          <button type="submit" class="btn">Open email to send</button>
+          <p id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">© 2026 Mohamad Hamdan</div>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer class="site-footer">© <span id="year">2026</span> Mohamad Hamdan</footer>
+  <script src="landing.js"></script>
 </body>
 </html>

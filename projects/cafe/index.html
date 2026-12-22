@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cedar Cup Café (demo)</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:#fff6e8;color:#3b2316}
+header,section,footer{padding:1.5rem 7%}
+header{display:flex;justify-content:space-between;font-weight:700;font-size:1.3rem}
+a{color:inherit;text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between;background:#e8622c;color:#fff;padding-block:4rem}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.05;margin:0 0 1rem}
+.btn{display:inline-block;background:#fff;color:#b4421a;padding:.9rem 1.6rem;border-radius:99px;font-weight:700}
+.cup{font-size:clamp(7rem,18vw,14rem);background:#ffc857;border-radius:50%;padding:2rem 3rem}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.menu div{background:#fff;border-radius:14px;padding:1.5rem;font-size:1.2rem}
+footer{font-size:.9rem}
+</style></head><body>
+<header><span>Cedar Cup</span><a href="#menu">Menu</a></header>
+<section class="hero"><div><h1>Fresh coffee,<br>warm mornings</h1><p>Coffee and pastries made daily.</p><a class="btn" href="#menu">See the menu</a></div><div class="cup" aria-hidden="true">☕</div></section>
+<h2 style="padding:0 7%" id="menu">Favourites</h2>
+<section class="menu"><div>☕ Cappuccino</div><div>🥐 Butter croissant</div><div>🍰 Honey cake</div></section>
+<footer>Demo design by ProDeveloper. Cedar Cup is a made-up business.</footer>
+</body></html>

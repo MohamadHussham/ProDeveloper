@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="56" viewBox="0 0 270 56">
+<rect width="56" height="56" rx="13" fill="#0c1a36"/>
+<path d="M15 12 L43 27 L30 31 L25 44 Z" fill="#fff"/>
+<path d="M30 31 L43 43" stroke="#9db6f2" stroke-width="3"/>
+<circle cx="44" cy="44" r="4" fill="#9db6f2"/>
+<text x="68" y="37" font-family="Segoe UI,Arial,sans-serif" font-size="27" textLength="196" lengthAdjust="spacingAndGlyphs" fill="#0c1a36"><tspan font-weight="700" fill="#3f63b5">Pro</tspan><tspan font-weight="600">Developer</tspan></text>
+</svg>
